@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gráfico de Ventas</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Generador de Gráficos</h2>
+
+    <form id="formulario">
+        <h2>Ventas totales</h2>
+        <h3>Por mes:</h3>
+        <div style="flex:1" class="field">
+            <label for="enero">Enero</label>
+            <input id="enero" name="enero" type="text"/>
+        </div>
+
+        <div style="flex:1" class="field">
+            <label for="febrero">Febrero</label>
+            <input id="febrero" name="febrero" type="text"/>
+        </div>
+
+        <div style="flex:1" class="field">
+            <label for="marzo">Marzo</label>
+            <input id="marzo" name="marzo" type="text"/>
+        </div>
+
+        <div style="flex:1" class="field">
+            <label for="abril">Abril</label>
+            <input id="abril" name="abril" type="text"/>
+        </div>
+
+        <div style="flex:1" class="field">
+            <label for="mayo">Mayo</label>
+            <input id="mayo" name="mayo" type="text"/>
+        </div>
+
+        <div style="flex:1" class="field">
+            <label for="junio">Junio</label>
+            <input id="junio" name="junio" type="text"/>
+        </div>
+
+        <div style="flex:1" class="field">
+            <label for="julio">Julio</label>
+            <input id="julio" name="julio" type="text"/>
+        </div>
+
+        <div style="flex:1" class="field">
+            <label for="agosto">Agosto</label>
+            <input id="agosto" name="agosto" type="text"/>
+        </div>
+
+        <div style="flex:1" class="field">
+            <label for="septiembre">Septiembre</label>
+            <input id="septiembre" name="septiembre" type="text"/>
+        </div>
+
+        <div style="flex:1" class="field">
+            <label for="octubre">Octubre</label>
+            <input id="octubre" name="octubre" type="text"/>
+        </div>
+
+        <div style="flex:1" class="field">
+            <label for="noviembre">Noviembre</label>
+            <input id="noviembre" name="noviembre" type="text"/>
+        </div>
+
+        <div style="flex:1" class="field">
+            <label for="diciembre">Diciembre</label>
+            <input id="diciembre" name="diciembre" type="text"/>
+        </div>
+        <label for="tipo">Tipo de gráfico:</label>
+        <select id="tipo">
+            <option value="bar">Barras</option>
+            <option value="line">Línea</option>
+            <option value="pie">Pastel</option>
+        </select>
+        <br><br>
+
+        <button type="submit">Generar gráfico</button>
+    </form>
+
+    <div id="chartContainer">
+        <canvas id="grafico"></canvas>
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
